@@ -1,0 +1,23 @@
+if game:GetService("StarterGui"):SetCore("PromptForInput",{Title="Technican Flash Hub",Question="Kulcs:",Placeholder="flash123",Button1="OK"}) \~= "flash123" then 
+    game.Players.LocalPlayer:Kick("Hibás kulcs!") 
+    return 
+end
+
+local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+local Window = Fluent:CreateWindow({
+    Title = "Technican Flash Hub",
+    SubTitle = "by Balintthun",
+    Acrylic = true,
+    Theme = "Dark"
+})
+
+local Combat = Window:AddTab({Title = "Combat"})
+local Visuals = Window:AddTab({Title = "Visuals"})
+
+Combat:AddToggle("Aimbot", {Title = "Aimbot", Default = false})
+Combat:AddToggle("Ragebot", {Title = "Ragebot (Silent Aim)", Default = false})
+Combat:AddToggle("Spinbot", {Title = "Spinbot", Default = false})
+
+Visuals:AddToggle("ESP", {Title = "Player ESP", Default = false})
+
+print("✅ Technican Flash Hub by Balintthun betöltve")
